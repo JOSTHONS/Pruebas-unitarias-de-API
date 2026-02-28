@@ -1,0 +1,143 @@
+2026-02-27 01:19:28,252 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+2026-02-27 01:19:28,254 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-27 01:19:28,257 INFO sqlalchemy.engine.Engine select current_schema()
+2026-02-27 01:19:28,259 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-27 01:19:28,261 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+2026-02-27 01:19:28,262 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-27 01:19:28,264 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-27 01:19:28,274 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 01:19:28,275 INFO sqlalchemy.engine.Engine [generated in 0.00127s] {'table_name': 'estudiantes', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 01:19:28,281 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 01:19:28,282 INFO sqlalchemy.engine.Engine [cached since 0.008327s ago] {'table_name': 'calificaciones', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 01:19:28,283 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 01:19:28,284 INFO sqlalchemy.engine.Engine [cached since 0.01087s ago] {'table_name': 'usuarios', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 01:19:28,286 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 01:19:28,287 INFO sqlalchemy.engine.Engine [cached since 0.01337s ago] {'table_name': 'materias', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 01:19:28,290 INFO sqlalchemy.engine.Engine COMMIT
+[OK] Tablas creadas correctamente
+[RUNNING] Servidor iniciado en http://localhost:5000
+ * Serving Flask app 'app'
+ * Debug mode: on
+2026-02-27 01:19:30,407 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+2026-02-27 01:19:30,408 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-27 01:19:30,410 INFO sqlalchemy.engine.Engine select current_schema()
+2026-02-27 01:19:30,411 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-27 01:19:30,412 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+2026-02-27 01:19:30,413 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-27 01:19:30,414 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-27 01:19:30,423 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 01:19:30,425 INFO sqlalchemy.engine.Engine [generated in 0.00224s] {'table_name': 'estudiantes', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 01:19:30,433 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 01:19:30,435 INFO sqlalchemy.engine.Engine [cached since 0.01138s ago] {'table_name': 'calificaciones', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 01:19:30,437 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 01:19:30,438 INFO sqlalchemy.engine.Engine [cached since 0.01455s ago] {'table_name': 'usuarios', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 01:19:30,440 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 01:19:30,441 INFO sqlalchemy.engine.Engine [cached since 0.01745s ago] {'table_name': 'materias', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 01:19:30,443 INFO sqlalchemy.engine.Engine COMMIT
+[OK] Tablas creadas correctamente
+[RUNNING] Servidor iniciado en http://localhost:5000
+2026-02-27 01:20:37,966 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-27 01:20:37,972 INFO sqlalchemy.engine.Engine SELECT estudiantes.id AS estudiantes_id, estudiantes.matricula AS estudiantes_matricula, estudiantes.nombre AS estudiantes_nombre, estudiantes.apellido AS estudiantes_apellido, estudiantes.email AS estudiantes_email, estudiantes.carrera AS estudiantes_carrera, estudiantes.semestre AS estudiantes_semestre, estudiantes.fecha_registro AS estudiantes_fecha_registro, estudiantes.activo AS estudiantes_activo 
+FROM estudiantes 
+WHERE estudiantes.activo = true AND estudiantes.carrera = %(carrera_1)s 
+ LIMIT %(param_1)s OFFSET %(param_2)s
+2026-02-27 01:20:37,973 INFO sqlalchemy.engine.Engine [generated in 0.00123s] {'carrera_1': 'DSM', 'param_1': 2, 'param_2': 2}
+2026-02-27 01:20:37,982 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-02-27 01:22:16,046 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-27 01:22:16,048 INFO sqlalchemy.engine.Engine SELECT estudiantes.id AS estudiantes_id, estudiantes.matricula AS estudiantes_matricula, estudiantes.nombre AS estudiantes_nombre, estudiantes.apellido AS estudiantes_apellido, estudiantes.email AS estudiantes_email, estudiantes.carrera AS estudiantes_carrera, estudiantes.semestre AS estudiantes_semestre, estudiantes.fecha_registro AS estudiantes_fecha_registro, estudiantes.activo AS estudiantes_activo 
+FROM estudiantes 
+WHERE estudiantes.activo = true AND estudiantes.carrera = %(carrera_1)s 
+ LIMIT %(param_1)s OFFSET %(param_2)s
+2026-02-27 01:22:16,049 INFO sqlalchemy.engine.Engine [cached since 98.08s ago] {'carrera_1': 'DSM', 'param_1': 10, 'param_2': 0}
+2026-02-27 01:22:16,060 INFO sqlalchemy.engine.Engine SELECT count(*) AS count_1 
+FROM (SELECT estudiantes.id AS estudiantes_id, estudiantes.matricula AS estudiantes_matricula, estudiantes.nombre AS estudiantes_nombre, estudiantes.apellido AS estudiantes_apellido, estudiantes.email AS estudiantes_email, estudiantes.carrera AS estudiantes_carrera, estudiantes.semestre AS estudiantes_semestre, estudiantes.fecha_registro AS estudiantes_fecha_registro, estudiantes.activo AS estudiantes_activo 
+FROM estudiantes 
+WHERE estudiantes.activo = true AND estudiantes.carrera = %(carrera_1)s) AS anon_1
+2026-02-27 01:22:16,061 INFO sqlalchemy.engine.Engine [generated in 0.00119s] {'carrera_1': 'DSM'}
+2026-02-27 01:22:16,064 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-02-27 01:27:16,013 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-27 01:27:16,017 INFO sqlalchemy.engine.Engine SELECT estudiantes.id AS estudiantes_id, estudiantes.matricula AS estudiantes_matricula, estudiantes.nombre AS estudiantes_nombre, estudiantes.apellido AS estudiantes_apellido, estudiantes.email AS estudiantes_email, estudiantes.carrera AS estudiantes_carrera, estudiantes.semestre AS estudiantes_semestre, estudiantes.fecha_registro AS estudiantes_fecha_registro, estudiantes.activo AS estudiantes_activo 
+FROM estudiantes 
+WHERE estudiantes.activo = true 
+ LIMIT %(param_1)s OFFSET %(param_2)s
+2026-02-27 01:27:16,018 INFO sqlalchemy.engine.Engine [generated in 0.00157s] {'param_1': 10, 'param_2': 0}
+2026-02-27 01:27:16,027 INFO sqlalchemy.engine.Engine SELECT count(*) AS count_1 
+FROM (SELECT estudiantes.id AS estudiantes_id, estudiantes.matricula AS estudiantes_matricula, estudiantes.nombre AS estudiantes_nombre, estudiantes.apellido AS estudiantes_apellido, estudiantes.email AS estudiantes_email, estudiantes.carrera AS estudiantes_carrera, estudiantes.semestre AS estudiantes_semestre, estudiantes.fecha_registro AS estudiantes_fecha_registro, estudiantes.activo AS estudiantes_activo 
+FROM estudiantes 
+WHERE estudiantes.activo = true) AS anon_1
+2026-02-27 01:27:16,028 INFO sqlalchemy.engine.Engine [generated in 0.00161s] {}
+2026-02-27 01:27:16,033 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-02-27 09:17:37,567 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-27 09:17:37,574 INFO sqlalchemy.engine.Engine SELECT estudiantes.id AS estudiantes_id, estudiantes.matricula AS estudiantes_matricula, estudiantes.nombre AS estudiantes_nombre, estudiantes.apellido AS estudiantes_apellido, estudiantes.email AS estudiantes_email, estudiantes.carrera AS estudiantes_carrera, estudiantes.semestre AS estudiantes_semestre, estudiantes.fecha_registro AS estudiantes_fecha_registro, estudiantes.activo AS estudiantes_activo 
+FROM estudiantes 
+WHERE estudiantes.matricula = %(matricula_1)s 
+ LIMIT %(param_1)s
+2026-02-27 09:17:37,576 INFO sqlalchemy.engine.Engine [generated in 0.00168s] {'matricula_1': '12345', 'param_1': 1}
+2026-02-27 09:17:37,591 INFO sqlalchemy.engine.Engine INSERT INTO estudiantes (matricula, nombre, apellido, email, carrera, semestre, fecha_registro, activo) VALUES (%(matricula)s, %(nombre)s, %(apellido)s, %(email)s, %(carrera)s, %(semestre)s, %(fecha_registro)s, %(activo)s) RETURNING estudiantes.id
+2026-02-27 09:17:37,592 INFO sqlalchemy.engine.Engine [generated in 0.00145s] {'matricula': '12345', 'nombre': 'towy', 'apellido': 'el loco valdez', 'email': 'ggeroslol@universidad.edu.mx', 'carrera': 'Conta', 'semestre': 2, 'fecha_registro': datetime.datetime(2026, 2, 27, 15, 17, 37, 591618), 'activo': True}
+2026-02-27 09:17:37,619 INFO sqlalchemy.engine.Engine COMMIT
+2026-02-27 09:17:37,625 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-27 09:17:37,628 INFO sqlalchemy.engine.Engine SELECT estudiantes.id AS estudiantes_id, estudiantes.matricula AS estudiantes_matricula, estudiantes.nombre AS estudiantes_nombre, estudiantes.apellido AS estudiantes_apellido, estudiantes.email AS estudiantes_email, estudiantes.carrera AS estudiantes_carrera, estudiantes.semestre AS estudiantes_semestre, estudiantes.fecha_registro AS estudiantes_fecha_registro, estudiantes.activo AS estudiantes_activo 
+FROM estudiantes 
+WHERE estudiantes.id = %(pk_1)s
+2026-02-27 09:17:37,628 INFO sqlalchemy.engine.Engine [generated in 0.00072s] {'pk_1': 4}
+2026-02-27 09:17:37,631 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-02-27 09:17:50,087 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-27 09:17:50,088 INFO sqlalchemy.engine.Engine SELECT estudiantes.id AS estudiantes_id, estudiantes.matricula AS estudiantes_matricula, estudiantes.nombre AS estudiantes_nombre, estudiantes.apellido AS estudiantes_apellido, estudiantes.email AS estudiantes_email, estudiantes.carrera AS estudiantes_carrera, estudiantes.semestre AS estudiantes_semestre, estudiantes.fecha_registro AS estudiantes_fecha_registro, estudiantes.activo AS estudiantes_activo 
+FROM estudiantes 
+WHERE estudiantes.matricula = %(matricula_1)s 
+ LIMIT %(param_1)s
+2026-02-27 09:17:50,090 INFO sqlalchemy.engine.Engine [cached since 12.52s ago] {'matricula_1': '12345', 'param_1': 1}
+2026-02-27 09:17:50,092 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-02-27 09:18:29,249 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-27 09:18:29,251 INFO sqlalchemy.engine.Engine SELECT estudiantes.id AS estudiantes_id, estudiantes.matricula AS estudiantes_matricula, estudiantes.nombre AS estudiantes_nombre, estudiantes.apellido AS estudiantes_apellido, estudiantes.email AS estudiantes_email, estudiantes.carrera AS estudiantes_carrera, estudiantes.semestre AS estudiantes_semestre, estudiantes.fecha_registro AS estudiantes_fecha_registro, estudiantes.activo AS estudiantes_activo 
+FROM estudiantes 
+WHERE estudiantes.activo = true 
+ LIMIT %(param_1)s OFFSET %(param_2)s
+2026-02-27 09:18:29,251 INFO sqlalchemy.engine.Engine [cached since 2.83e+04s ago] {'param_1': 10, 'param_2': 0}
+2026-02-27 09:18:29,256 INFO sqlalchemy.engine.Engine SELECT count(*) AS count_1 
+FROM (SELECT estudiantes.id AS estudiantes_id, estudiantes.matricula AS estudiantes_matricula, estudiantes.nombre AS estudiantes_nombre, estudiantes.apellido AS estudiantes_apellido, estudiantes.email AS estudiantes_email, estudiantes.carrera AS estudiantes_carrera, estudiantes.semestre AS estudiantes_semestre, estudiantes.fecha_registro AS estudiantes_fecha_registro, estudiantes.activo AS estudiantes_activo 
+FROM estudiantes 
+WHERE estudiantes.activo = true) AS anon_1
+2026-02-27 09:18:29,257 INFO sqlalchemy.engine.Engine [cached since 2.83e+04s ago] {}
+2026-02-27 09:18:29,259 INFO sqlalchemy.engine.Engine ROLLBACK
+2026-02-27 09:24:33,629 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+2026-02-27 09:24:33,630 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-27 09:24:33,633 INFO sqlalchemy.engine.Engine select current_schema()
+2026-02-27 09:24:33,633 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-27 09:24:33,634 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+2026-02-27 09:24:33,635 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-27 09:24:33,636 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-27 09:24:33,641 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 09:24:33,641 INFO sqlalchemy.engine.Engine [generated in 0.00088s] {'table_name': 'estudiantes', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 09:24:33,645 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 09:24:33,646 INFO sqlalchemy.engine.Engine [cached since 0.005478s ago] {'table_name': 'calificaciones', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 09:24:33,647 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 09:24:33,648 INFO sqlalchemy.engine.Engine [cached since 0.007198s ago] {'table_name': 'usuarios', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 09:24:33,649 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+2026-02-27 09:24:33,649 INFO sqlalchemy.engine.Engine [cached since 0.00894s ago] {'table_name': 'materias', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+2026-02-27 09:24:33,651 INFO sqlalchemy.engine.Engine COMMIT
