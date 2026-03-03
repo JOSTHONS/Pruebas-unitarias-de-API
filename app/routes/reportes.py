@@ -37,6 +37,13 @@ def reporte_ventas():
     mes = request.args.get("mes", datetime.now().month, type=int)
     anio = request.args.get("anio", datetime.now().year, type=int)
     
+    from flask_jwt_extended import get_jwt_identity
+    from app.models.usuario import Usuario
+    current_user_id = get_jwt_identity()
+    usuario = Usuario.query.get(current_user_id)
+    if not usuario or usuario.rol != "admin":
+        return jsonify({"error": "Acceso denegado"}), 403
+
     # Consulta con agregaciones SQL para las ordenes
     resultado = db.session.query(
         func.count(Orden.id).label("total_ordenes"),

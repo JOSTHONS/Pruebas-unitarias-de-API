@@ -56,7 +56,7 @@ def obtener_kardex(id):
         "calificaciones": [c.to_dict() for c in calificaciones]
     }), 200
 
-@cal_bp.route("/calificaciones/", methods=["POST"])
+@cal_bp.route("/calificaciones", methods=["POST"])
 def registrar_calificacion():
     """Registra una nueva calificación para un estudiante.
     ---

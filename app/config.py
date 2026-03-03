@@ -28,3 +28,18 @@ class ProductionConfig(Config):
     """Configuración para producción (servidor real)."""
     DEBUG = False
     SQLALCHEMY_ECHO = False  # No mostrar SQL en producción
+
+class TestingConfig(Config):
+    """
+    Configuración exclusiva para pruebas.
+    Usa SQLite en memoria: ultra rapido y no requiere PostgreSQL.
+    """
+    TESTING = True
+    DEBUG = False
+    # SQLite en memoria: base de datos que vive solo durante las pruebas
+    SQLALCHEMY_DATABASE_URI = "sqlite:///:memory:"
+    # Desactivar CSRF para facilitar pruebas de formularios
+    WTF_CSRF_ENABLED = False
+    # JWT sin expiración en pruebas (evita problemas de tiempo)
+    JWT_ACCESS_TOKEN_EXPIRES = False
+

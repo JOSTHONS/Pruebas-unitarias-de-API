@@ -123,3 +123,19 @@ def perfil():
         "rol": usuario.rol,
         "email": usuario.email
     }), 200
+
+@auth_bp.route("/admin/usuarios/<int:id>", methods=["DELETE"])
+@jwt_required()
+def eliminar_usuario_admin(id):
+    """Ruta protegida por rol: solo admin."""
+    # En un sistema real extraemos el rol del token de esta manera:
+    usuario_id = get_jwt_identity()
+    usuario = Usuario.query.get(usuario_id)
+    
+    if not usuario or usuario.rol != "admin":
+        return jsonify({"error": "Acceso denegado, solo administradores"}), 403
+        
+    usuario_a_eliminar = Usuario.query.get_or_404(id)
+    db.session.delete(usuario_a_eliminar)
+    db.session.commit()
+    return jsonify({"mensaje": "Usuario eliminado"}), 200
